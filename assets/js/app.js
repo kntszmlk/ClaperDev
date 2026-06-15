@@ -26,6 +26,7 @@ import { Presenter } from "./presenter";
 import { Manager } from "./manager";
 import Split from "split-grid";
 import CustomHooks from "./hooks";
+import { WheelSpinner } from "./wheel";
 import { TourGuideClient } from "@sjmc11/tourguidejs/src/Tour";
 import "./admin-charts.js";
 window.moment = moment;
@@ -684,7 +685,7 @@ Hooks.CSVDownloader = {
 
 // Merge our custom hooks with the existing hooks
 Object.assign(Hooks, CustomHooks);
-
+Hooks.WheelSpinner = WheelSpinner;
 let liveSocket = new LiveSocket("/live", Socket, {
   params: {
     _csrf_token: csrfToken,

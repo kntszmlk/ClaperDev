@@ -72,7 +72,7 @@ defmodule ClaperWeb.Router do
       live("/events/new", EventLive.Index, :new)
       live("/events/:id/edit", EventLive.Index, :edit)
       live("/events/:id/stats", StatLive.Index, :index)
-
+      live("/wheel", WheelLive.Index, :index)
       live("/users/settings", UserSettingsLive.Show, :show)
       live("/users/settings/edit/password", UserSettingsLive.Show, :edit_password)
       live("/users/settings/edit/email", UserSettingsLive.Show, :edit_email)
